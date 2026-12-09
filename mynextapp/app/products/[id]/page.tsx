@@ -1,5 +1,5 @@
 import React from "react";
-import Link from "next/link";
+export const instant = false;
 type ProductDetailPageProps = {
   params: Promise<{
     id: string;
@@ -10,6 +10,8 @@ const ProductDetailPage = async ({ params }: ProductDetailPageProps) => {
   return <main className="p-8">
     <h1 className="text-3xl font-bold">รายละเอียดสินค้า</h1>
     <p className="mt-4">Product ID: {id}</p>
+
+    
   </main>;
 };
 

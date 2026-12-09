@@ -34,7 +34,7 @@ const ProductsPage = async () => {
             <h2 className="text-xl font-semibold">{item.name}</h2>
             <p className="text-md font-semibold">{item.price} บาท</p>
 
-            <Link href={`/product/${item.id}`} className="mt-4 inline-block -rounded bg-black px-4 py-2 text-white">ดูรายละเอียด</Link>
+            <Link href={`/products/${item.id}`} className="mt-4 inline-block rounded bg-black px-4 py-2 text-white">ดูรายละเอียด</Link>
           </div>
         ))}
       </div>
