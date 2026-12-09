@@ -1,5 +1,10 @@
 import React from 'react'
+import type {Metadata} from 'next'
 
+export const metadata: Metadata ={
+  title: "About | Nextjs",
+  description:"Lern nextjs"
+}
 const AboutPage = () => {
   return (
     <div>page</div>
